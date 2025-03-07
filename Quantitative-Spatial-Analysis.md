@@ -26,7 +26,7 @@ Spatial datasets currently supported:
 The backend used for data storage and analysis is [Cirro](https://cirro.bio).
 Upload datasets to your Cirro account to analyze them with this toolkit.
 
-### Analysis Steps
+### Run Comparative Analysis
 
 #### 1. Log In
 
@@ -80,7 +80,7 @@ but not in combination.
 - Modify any of the analysis parameters as needed
 - Click "Run" to launch the analysis
 
-#### 4. Explore Analysis Results
+### Explore Analysis Results
 
 Select a completed analysis using the checkbox to the left of its name.
 
